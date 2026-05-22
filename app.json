@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Tapro Travels",
+    "slug": "tapro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.trulysrilanka.app"
+    },
+    "android": {
+      "package": "com.trulysrilanka.app"
+    }
+  }
+}
